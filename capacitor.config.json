@@ -1,0 +1,9 @@
+{
+  "appId": "com.alienengine.v1radar",
+  "appName": "ALIEN V1 RADAR",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
